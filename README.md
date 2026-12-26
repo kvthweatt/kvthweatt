@@ -1,5 +1,9 @@
 # Hi there, I'm Karac Thweatt! 👋
 I'm a passionate software developer with a love for open-source contributions and innovative projects. With a strong background in full-stack development, I enjoy working on challenging problems and learning new technologies.
+
+## Music:
+- My phonk playlist: [Phonk Me Up](https://music.youtube.com/playlist?list=PLrIi6L3kqOFl9u_gj02Wl6OghD6a1CiwG)
+- My coding playlist: [Wizard Music](https://music.youtube.com/playlist?list=PLrIi6L3kqOFkhT19cJPdLT60LWyT5lgN2)
 ## 🔧 Technologies & Tools
 - **Languages:**
 ![Static Badge](https://img.shields.io/badge/Flux-%202%20years-silver)
