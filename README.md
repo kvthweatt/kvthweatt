@@ -6,7 +6,7 @@ I'm a passionate software developer with a love for open-source contributions an
 - My coding playlist: [Wizard Music](https://music.youtube.com/playlist?list=PLrIi6L3kqOFkhT19cJPdLT60LWyT5lgN2)
 ## 🔧 Technologies & Tools
 - **Languages:**
-![Static Badge](https://img.shields.io/badge/Flux-%202%20years-silver)
+![Static Badge](https://img.shields.io/badge/IDEKA-%202%20years-silver)
 ![Static Badge](https://img.shields.io/badge/Python-7+%20years-gold)
 ![Static Badge](https://img.shields.io/badge/C++-9+%20years-blue)
 ![Static Badge](https://img.shields.io/badge/Rust-3+%20years-brown)
